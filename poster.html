@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scan for feedback — print/poster</title>
+<style>
+  @media print { body { margin: 0; } .page { box-shadow: none; } }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #e8e8e8;
+    display: flex; justify-content: center;
+    padding: 20px; margin: 0;
+  }
+  .page {
+    background: #fff;
+    width: 210mm; max-width: 100%;
+    min-height: 260mm;
+    box-shadow: 0 2px 12px rgba(0,0,0,.2);
+    box-sizing: border-box;
+    padding: 18mm 16mm;
+    text-align: center;
+  }
+  .band {
+    background: linear-gradient(135deg, #005EB8, #003087);
+    color: #fff;
+    margin: -18mm -16mm 12mm;
+    padding: 14mm 12mm;
+  }
+  .band .org { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; opacity: .92; }
+  .band h1 { font-size: 30px; margin: 8px 0 6px; font-weight: 600; }
+  .band .meta { font-size: 16px; opacity: .95; }
+  .scanme { font-size: 26px; font-weight: 600; color: #003087; margin: 8mm 0 4mm; }
+  .qr { width: 95mm; max-width: 70%; height: auto; margin: 2mm auto; display: block; }
+  .hint { color: #555; font-size: 15px; margin-top: 4mm; }
+  .url { color: #005EB8; font-size: 14px; margin-top: 3mm; word-break: break-all; }
+  .foot { color: #888; font-size: 12.5px; margin-top: 10mm; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="band">
+      <div class="org">Betsi Cadwaladr University Health Board &nbsp;•&nbsp; Ysbyty Gwynedd, Bangor</div>
+      <h1>Gestational Trophoblastic Disease<br>Teaching Session Feedback</h1>
+      <div class="meta">Presented by <strong>Dr Varinder Kaur</strong> &nbsp;•&nbsp; 4 December 2026</div>
+    </div>
+    <div class="scanme">Scan to give feedback</div>
+    <img class="qr" src="GTD-FEEDBACK-QR.png" alt="Feedback form QR code">
+    <div class="hint">Point your phone camera at the code — the form takes about 2 minutes.<br>Anonymous unless you choose to add your name.</div>
+    <div class="url">https://dragonmonk111.github.io/gtd-feedback/</div>
+    <div class="foot">Thank you — your feedback goes directly to the presenter and shapes future sessions.</div>
+  </div>
+</body>
+</html>
